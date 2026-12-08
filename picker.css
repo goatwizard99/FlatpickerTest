@@ -1,0 +1,50 @@
+@font-face {
+  font-family: "Glyphicons Halflings";
+  src: url("vendor/webfonts/glyphicons-halflings-regular.woff2") format("woff2");
+}
+
+#open-picker .glyphicon,
+.bootstrap-datetimepicker-widget .glyphicon {
+  position: relative;
+  top: 1px;
+  display: inline-block;
+  font: normal 1em/1 "Glyphicons Halflings";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.glyphicon-time::before { content: "\e023"; }
+.glyphicon-calendar::before { content: "\e109"; }
+.glyphicon-chevron-left::before { content: "\e079"; }
+.glyphicon-chevron-right::before { content: "\e080"; }
+.glyphicon-chevron-up::before { content: "\e113"; }
+.glyphicon-chevron-down::before { content: "\e114"; }
+
+/* Restore the Bootstrap 3 styles used by the original picker markup. */
+.bootstrap-datetimepicker-widget.dropdown-menu {
+  font: 14px/1.42857143 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: #333;
+  background: #fff;
+  background-clip: padding-box;
+  border: 1px solid rgba(0, 0, 0, .15);
+  border-radius: 4px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, .175);
+}
+
+.bootstrap-datetimepicker-widget :where(.table-condensed > :is(thead, tbody) > tr > :is(th, td)) {
+  padding: 5px;
+}
+
+.bootstrap-datetimepicker-widget .collapse.in {
+  display: block;
+}
+
+.bootstrap-datetimepicker-widget a[data-action] {
+  color: #337ab7;
+  text-decoration: none;
+}
+
+.bootstrap-datetimepicker-widget a[data-action]:hover,
+.bootstrap-datetimepicker-widget a[data-action]:focus {
+  color: #23527c;
+}
